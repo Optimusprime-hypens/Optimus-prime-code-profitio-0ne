@@ -1,0 +1,88 @@
+/* 
+
+title
+description
+your name, date
+
+additional comments
+
+*/
+
+body {
+  background-color: #D6C54E;
+  background-color: #BAB6F7;
+  text-align: middle;
+  margin: 0;
+  padding: 0;
+  font-size:20px;
+
+  font-family: "Monsieur La Doulaise", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*==========content============== */
+main {
+  padding: 40px;
+}
+
+
+/*==========navigation============== */
+nav {
+  background-color: #D6BE76;
+  padding: 10px 0;
+  
+  /*flexible box layout see: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout */
+  display: flex;
+  
+  /*  align items along the main axis of a flex container */
+  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content */
+  justify-content: center;
+  
+  /*define the spacing between rows and columns in layout models */
+  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/gap*/
+  gap: 10px;
+}
+
+/* default navigation */
+nav a {
+  background-color: #D70028;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+nav a:hover {
+  background-color: #D73F0C;
+}
+
+nav a.active {
+  background-color: #68150A;
+}
+
+main {
+
+}
+
+p {
+  width: 100%;
+  max-width: 500px; 
+  padding: 20px;
+}
+.fade {
+  background-color: #db1f48;
+  color: white;
+  transition: background-color 1s;
+}
+
+.fade:hover {
+  background-color: #004369;
+}
+
+.fade:focus,
+.fade:active {
+  background-color: black;
+  transition: none;
+}
